@@ -1,0 +1,26 @@
+{
+  "design": "家居日用品电商「云盒优选」教学合成数据",
+  "source": "项目随附可供参考的三张 CSV",
+  "n_sku": 30,
+  "n_package": 29,
+  "n_box": 22,
+  "n_bag": 7,
+  "n_order": 1000,
+  "qty_per_line": [
+    5,
+    19
+  ],
+  "sku_per_order": [
+    5,
+    14
+  ],
+  "items_per_order": [
+    42,
+    203
+  ],
+  "order_volume_mm3": [
+    4151065,
+    42742681
+  ],
+  "note": "全部数值为教学合成数据，不对应任何真实数据。"
+}

@@ -1,0 +1,23 @@
+Block packing run summary
+===================================================
+orders                : 1000
+solved                : 1000
+wall clock (s)        : 66.839
+avg solve per order ms: 621.5 (max 8765.3)
+time limit per order  : 0 ms
+beam widths           : w0=1, w*=sqrt(2), cap=16
+min_fr / max_bl       : 0.980 / 10000
+eval alpha/beta/gamma : 4/1/0.2
+deformation enabled   : false (max 10%)
+bags enabled          : true
+avg upper bound boxes : 82.0578%
+avg upper bound +bags : 88.9111%
+avg actual load ratio : 83.8193%
+gap to relevant UB    : 5.0918 pp (boxes+bags)
+avg blocks            : 8259.7 (max 10000, avg general 6074.0)
+block-set truncated   : 413 orders
+avg beam rounds       : 4.0
+avg greedy evaluations: 252
+greedy fallback used  : 0 orders
+total material cost   : 3852.30 CNY
+verification errors   : 0

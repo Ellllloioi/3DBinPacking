@@ -1,0 +1,15 @@
+[package]
+name = "bs3dbpp"
+version = "0.1.0"
+edition = "2021"
+description = "Block-based beam-search solver for single-order multi-container 3D packing"
+
+[dependencies]
+encoding_rs = "0.8"
+rayon = "1.10"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"
