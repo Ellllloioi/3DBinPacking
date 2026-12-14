@@ -258,7 +258,13 @@ def main() -> int:
 
     dirs = args.results
     if dirs is None:
-        dirs = [RESULTS / run["dir"] for run in RUNS if (RESULTS / run["dir"]).exists()]
+        # The default sweep covers rigid runs only.  The deformation run needs
+        # --allow-deform and is verified explicitly (see tools/run_all.sh).
+        dirs = [
+            RESULTS / run["dir"]
+            for run in RUNS
+            if run["group"] != "flex" and (RESULTS / run["dir"]).exists()
+        ]
     if not dirs:
         print("没有找到结果目录", file=sys.stderr)
         return 2
