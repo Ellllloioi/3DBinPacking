@@ -10,7 +10,7 @@
 
 依赖：
 
-- Rust 1.70+（`cargo`）
+- Rust 1.82+（`cargo`）
 - Python 3.9+
 - Python 包：`numpy`、`pandas`、`matplotlib`、`openpyxl`；可运行 `pip install -r requirements.txt`
 
