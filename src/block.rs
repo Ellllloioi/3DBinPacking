@@ -211,10 +211,10 @@ pub fn generate_blocks(
             let mut dims = sku.dims();
             if mask != 0 {
                 let f = 1.0 - params.max_deform;
-                for k in 0..3 {
+                for (k, dim) in dims.iter_mut().enumerate() {
                     if mask & (1 << k) != 0 {
-                        dims[k] = ((dims[k] as f64) * f).ceil() as i32;
-                        dims[k] = dims[k].max(1);
+                        *dim = ((*dim as f64) * f).ceil() as i32;
+                        *dim = (*dim).max(1);
                     }
                 }
             }

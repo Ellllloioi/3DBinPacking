@@ -130,7 +130,7 @@ pub fn build_knapsack_tables(
             if enable_deform && s.deformable {
                 d = ((d as f64) * (1.0 - max_deform)).ceil() as i32;
             }
-            std::iter::repeat(d.max(1)).take(n as usize)
+            std::iter::repeat_n(d.max(1), n as usize)
         });
         tables[axis] = subset_sum_table(cap[axis], weights);
     }
