@@ -135,7 +135,7 @@ def main() -> None:
             fmt_pct(flex["deform_avg_equivalent"]),
         ],
         [
-            "所选包装参照容积合计/$10^9$ mm$^3$",
+            "所选包装参照容积合计/10^9 mm^3",
             fmt_num(flex["rigid_volume"] / 1e9, 2),
             fmt_num(flex["deform_volume"] / 1e9, 2),
         ],
